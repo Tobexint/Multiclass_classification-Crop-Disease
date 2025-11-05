@@ -1,4 +1,7 @@
-## Objectives
+## Goal
+- To build a convolutional neural network and train it to classify images into one of five classes.
+
+### Objectives
 - Convert images from grayscale to RGB.
 - Resize Images
 - Normalize our data.
